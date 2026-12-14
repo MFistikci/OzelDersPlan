@@ -20,7 +20,7 @@ Next.js App Router, React, JavaScript, saf CSS, LocalStorage.
 ChatGPT ile özellik planlama, veri modeli, React bileşenleri, CSS, çakışma kontrolü ve README taslağı oluşturuldu. Kodun çalıştırılarak doğrulanması ve kullanıcı kabul testleri teslim öncesinde yapılmalıdır.
 
 ## Yayınlama
-`npm run build` komutu statik `out` klasörü üretir. Vercel'de GitHub deposunu içe aktararak Next.js projesini yayınlayın veya Netlify'da build komutu `npm run build`, yayın klasörü `out` olacak şekilde ayarlayın.
+`npm run build` komutu Next.js üretim derlemesini `.next` klasöründe oluşturur. Vercel'de GitHub deposunu içe aktarın. Framework Preset: Next.js; Root Directory: package.json dosyasının bulunduğu dizin; Output Directory: varsayılan (Override kapalı). Değişiklikleri kaydedip yeniden deploy edin. Yerel üretim testi için `npm run build` ardından `npm start` çalıştırın.
 
 ## Teslim kontrolü
 - Uygulamayı yerelde çalıştırın; kayıt, düzenleme, silme, çakışma ve sayfa yenileme testlerini yapın.
